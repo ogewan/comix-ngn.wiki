@@ -12,7 +12,7 @@ comix-ngn is
 - **small**
   - Maximum JS size should be no more than 50 KB with comments.
   - Maximum Min JS size expected to be no more than 30 KB.
-  - Current Size Numbers: ~~27~~ **25** KB raw, ~~20~~ **18** KB min, ~~14~~ **7** KB min + gzip
+  - Current Size Numbers: **30** KB raw, **21** KB min
 - **redundant**
   - comixngn has multiple fall-backs so that as long as the main file and script json file is loaded, it will work.
 - **extensible**
