@@ -1,5 +1,6 @@
 *Scripts are the brain that control the comic-ngn. Note: Actually JSON's don't have comments in them*
-*Version: 3*
+
+### *Version: 3*
 ``` js
 {
     "parent": null,//if this is a child, parent will reference the path to JSON that this is a continuation(child) of
