@@ -17,6 +17,10 @@ Registers comix-ngn functions in jQuery.
 * It must be loaded after both comix-ngn and jQuery.
 
 ## Regular Plugins
+### Diskus
+Adds disqus support.
+* Since comix-ngn is an SPA (Single Page Application), adding disqus conventionally, only presents one thread for the page. Diskus allows disqus thread's for every single page, changing along with page transition.
+
 ### Swip
 Adds swipe.js as a stage renderer.
 * Swipe uses formatted html and CSS to create carousel slides rather than by using canvas as in the default (Direction.js). As such it has more capability and backwards compatibility.
