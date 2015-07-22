@@ -6,18 +6,25 @@ In general, plugins follow a certain set of rules:
 * Order matters: When a plugin is loaded it makes itself the new default. Hence the last loaded plugin becomes the default functionality of whatever it modifies.
 
 ## Special Plugins
-### Bellerophon 
+### Bellerophon
+ [Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/plugins/bellerophon.cng.js) | [Min](https://github.com/ogewan/comix-ngn/blob/master/plugins/bellerophon.cng.min.js)
+
 Wraps pegasus.js to load files asynchronously. 
 * This plugin will load all of the resources in parallel rather than waiting on each individual resource. This plugin must be loaded **before** comix-ngn.
 * This plugin is so useful that it comes in the **embed version**, which has the advantages of Bellerophon, but defers comix-ngn and its plugins so the page doesn't have to wait for the scripts to load. **[Recommended]**
+* Bellerophon Embed  [Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/plugins/bellerophon.cng.embed.html) | [Min](https://github.com/ogewan/comix-ngn/blob/master/plugins/bellerophon.cng.min.embed.html)
 
-### comix-ngn JQ
+### comix-ngn JQ 
+[Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/comixngn.js)
+
 Registers comix-ngn functions in jQuery.
 * This isn't a plugin the traditional sense, it simply adds comix-ngn to jQuery.
 * It must be loaded after both comix-ngn and jQuery.
 
 ## Regular Plugins
 ### Diskus
+[Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/plugins/diskus.cng.js)
+
 Adds disqus support.
 * Since comix-ngn is an SPA (Single Page Application), adding disqus conventionally, only presents one thread for the page. Diskus allows disqus thread's for every single page, changing along with page transition.
 
