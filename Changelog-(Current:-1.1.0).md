@@ -63,6 +63,7 @@ attribute to preload images but not implemented yet
 
 **1.1.0** 
 * TBD
+
 ## comix-ngn Writer version 1.5.0 (beta)
 **0.5.0**: "Initial Setup, Versioning
 
