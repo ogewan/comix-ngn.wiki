@@ -1,5 +1,5 @@
 # Changelog
-## comix-ngn version 1.0.0 
+## comix-ngn version 1.1.0 
 ### Alpha
 **0.5.0**: Initial Setup, Version tracking
 
@@ -9,7 +9,7 @@
 
 **0.7.8**: Minor Modifications, page is aligned to center, index.html is cleaned up
 
-**0.8.2**: caruso updated, controls are now hid automatically, date is now formated, appifying the 
+**0.8.2**: caruso updated, controls are now hid automatically, date is now formmated, appifying the 
 stage
 
 **0.9.8**: stage.html template created, index html cleaned up, added isrc(imaginary source) 
@@ -61,6 +61,8 @@ attribute to preload images but not implemented yet
 ### Version 1
 **1.0.0** Routing and push state enabled, startpage option enabled, custom script addition and disposal added. All features for v1 I can think of are present.
 
+**1.1.0** 
+* TBD
 ## comix-ngn Writer version 1.5.0 (beta)
 **0.5.0**: "Initial Setup, Versioning
 
