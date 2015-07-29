@@ -22,7 +22,7 @@ Registers comix-ngn functions in jQuery.
 * It must be loaded after both comix-ngn and jQuery.
 
 ## Regular Plugins
-### Infinite (Untested)
+### Infinite
 [Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/nightly/plugins/infinite.cng.js)
 
 A modified version of Direction, [infdirection.js](http://ogewan.github.io/infinite-Direction/) that converts the carousel into an infinite canvas. It should work in theory, but even the js it wraps is buggy, unstable for now. 
