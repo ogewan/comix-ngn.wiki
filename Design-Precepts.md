@@ -10,8 +10,8 @@ comix-ngn is
 - **standalone**
   - The framework has no **external dependencies**, this saves function calls and increases robustness.
 - **small**
-  - Maximum Min JS size expected to be no more than 30 KB.
-  - Current Size Numbers: **28** KB min
+  - Maximum Min JS size should be no more than 30 KB.
+  - Current Size Numbers: **33** KB min :heavy_exclamation_mark:
 - **redundant**
   - comixngn has multiple fall-backs so that as long as the main file and script json file is loaded, it will work.
 - **extensible**
