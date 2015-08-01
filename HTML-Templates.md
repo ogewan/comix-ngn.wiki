@@ -4,6 +4,7 @@ Currently, there are two HTML templates. *If a template isn't provided, comix-ng
 
 **decor.html**
 ``` html
+<!--Default Template-->
 <div id="location"></div>
 <div id="archive">Archive</div>
 <div id="me">About Me</div>
@@ -15,6 +16,20 @@ Currently, there are two HTML templates. *If a template isn't provided, comix-ng
 
 **ctrls.html**
 ``` html
-<!--Not Implemented-->
+<!--Default Template--> 
+<ul>
+    <li style="display: inline;"><button class="frst" >|&lt;</button></li>
+    <li style="display: inline;"><button class="prev" rel="prev" accesskey="p">&lt; Prev</button></li>
+    <li style="display: inline;"><button class="rand" >Random</button></li>
+    <li style="display: inline;"><button class="next" rel="next" accesskey="n">Next &gt;</button></li>
+    <li style="display: inline;"><button class="last" >&gt;|</button></li>
+</ul>
 ```
 * This will add a formatted control bar for the Webcomic stage.
+* Instead of anchors, use buttons to avoid a bug with scrolling.
+* Class determines the function of the button.
+  * frst = First button
+  * prev = Previous button
+  * rand = Random button
+  * next = Next button
+  * last = Last button
