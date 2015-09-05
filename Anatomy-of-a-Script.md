@@ -1,13 +1,13 @@
 *Scripts are the brain that control the comic-ngn. Note: JSON's don't have comments in them*
 
-### *Version: 3*
+### *Version: 4*
 ``` js
 {
     "parent": null,//if this is a child, parent will reference the path to JSON that this is a continuation(child) of
     //else it will be null
     "offset": 0,//if this is a child, its pages will begin at the offset rather than zero,
     //this allows a parent to have multiple children. Furthermore, if a child with lower offset fails to load
-    //then subsequent children will not be affected. Granted the max size is 1000 pages, so a child loss is catostrophic,
+    //then subsequent children will not be affected. Granted the max size is 1000 pages, so a child loss is catastrophic,
     //but this ensures redundancy. Note: If the parent, fails to load, the children will never be refrenced.
     "pyr": {//settings that control pyoofreader, false if child(has a parent)
         "appendmismatch": false,//If there are more images in the directory than in the configuration file, attempt to automatically add them
@@ -25,6 +25,8 @@
     },
     "config": {//system settings, false if child(has a parent)
         "dir": "assets/",//directory for page sources, all sources must be descendants of this directory
+        "readdir": false,//#read direction, false for left to right
+        "additive": false,//#additive support enabling
         "pagestartnum": false,//#page start number, false for 0
         "chapterstartnum": false,//#chapter start number, false for 0
         "imgprebuffer": 5,//# of images to preload before current page
