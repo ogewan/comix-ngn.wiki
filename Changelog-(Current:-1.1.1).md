@@ -93,8 +93,9 @@ attribute to preload images but not implemented yet
 * patches in for loops: add var to iter var
 * cg-hot attribute added - reloads all content contained in element with this attribute
 * stagechange Hotcontent - implement cg-hot
+
 ## comix-ngn Writer version 1.0.0 
-### Beta
+### Alpha
 **0.5.0**: "Initial Setup, Version control
 
 **0.8.0**: Huge implementations, Object config by dynamic form injection for Page and Chapter, Setting config compartmentalized, design config added
@@ -102,7 +103,7 @@ attribute to preload images but not implemented yet
 **0.9.0**: added pyoofreader configuration, added continue a config file, but its not implemented script wise yet, pyoofreader not fully implemented yet
 
 **0.9.6**: pyoofreader gets its own version, continue config fully implemented, cosmetic changes, now able to download a stage and a template index.html
-
+### Beta
 **1.0.0**: Ready for beta
 
 **1.1.0**: Setup for refactoring, all JS re-specified and deferred, js enclosed in closure
@@ -120,5 +121,6 @@ attribute to preload images but not implemented yet
 * reading direction option - reading direction reverses the order of navigation buttons
 * disable design buttons
 * reorganization
+
 ## comix-ngn Pyoofreader Version 0.1.0 (beta)
 **0.1.0**: Implemented version, counts page dif and warns of Mismatch
