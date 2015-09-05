@@ -1,5 +1,5 @@
 # Changelog
-## comix-ngn version 1.1.1 
+## comix-ngn version 1.2.0 
 ### Alpha
 **0.5.0**: Initial Setup, Version tracking
 
