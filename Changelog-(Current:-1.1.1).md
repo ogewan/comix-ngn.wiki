@@ -1,5 +1,5 @@
 # Changelog
-## comix-ngn version 1.1.0 
+## comix-ngn version 1.1.1 
 ### Alpha
 **0.5.0**: Initial Setup, Version tracking
 
@@ -62,10 +62,40 @@ attribute to preload images but not implemented yet
 **1.0.0** Routing and push state enabled, startpage option enabled, custom script addition and disposal added. All features for v1 I can think of are present.
 
 **1.1.0** 
-* TBD
+* Reassigned global vars/functions under cG namespace
+* cG.recyclebin added, this allows temporary global-like variables, that are deleted on stageInjection
+* cG.queue - object that stores queued functions
+* cG.controllers - stores active controllers(navbars), counterpart to cPanel
+* Better script attribute processing
+* Version script attr added - adds the ability to override version settings.
+* air attr added - allows overwriting of script.config.dir
+* cG.avx - comix-ngn version in float form
+* cG.verbose - print function that allows printing in levels
+* direction updates
+* cg.avx overrides on functions
+* pg commands added: pg, at, my, navto. Pages are displayed sections of the app.
+* stage.internals added - allows real time manipulation of stage internal script
+* chapter commands added - counterpart to slide commands: ch_data, ch_count, ch_current, ch_go, ch_prev, ch_next, ch_frst, ch_last
+* AJAX requests wrapped in a function
+* stagechange added to queue - stores functions called on stage changei
+* controlInjection - injects controllers into page
+* stageInjection automatically recycles vars in recyclebin, adds cgcij attribute which keeps an element from being overwritten on repeated injections, archival protects previous non injected contents
+* route2page is now cG.route2Page under the global namespace
+* routing now supports multiple parameters although they are not processed
+* push state supports multiple formats
+* helpers|stick function added new functions to object
+* helpers|findClassesInside finds children elements of a class
+* bug fixes such as making accidental global functions in for loops local
 
-## comix-ngn Writer version 1.5.0 (beta)
-**0.5.0**: "Initial Setup, Versioning
+**1.1.1**
+* added comments and removed others
+* updated rollbar
+* patches in for loops: add var to iter var
+* cg-hot attribute added - reloads all content contained in element with this attribute
+* stagechange Hotcontent - implement cg-hot
+## comix-ngn Writer version 1.0.0 
+### Beta
+**0.5.0**: "Initial Setup, Version control
 
 **0.8.0**: Huge implementations, Object config by dynamic form injection for Page and Chapter, Setting config compartmentalized, design config added
 
@@ -78,6 +108,17 @@ attribute to preload images but not implemented yet
 **1.1.0**: Setup for refactoring, all JS re-specified and deferred, js enclosed in closure
 
 **1.5.0**: writer now supports v2 and v3 JSON, adds support for spinner
-
+### Version 1
+**1.0.0** 
+* mainsrc changed to host lib (labs)
+* updated jquery
+* use of labs feature fusebox
+* changed dir/tir to host server
+* needs to be updated, to newest version of bellerophon
+* added toolbar that allows export button, and setting/design accordion button to be available irregardless of scroll position. 
+* additive option added - additive allows a simpler method to add pages without requiring the configuration of the more complex script.json
+* reading direction option - reading direction reverses the order of navigation buttons
+* disable design buttons
+* reorganization
 ## comix-ngn Pyoofreader Version 0.1.0 (beta)
 **0.1.0**: Implemented version, counts page dif and warns of Mismatch
