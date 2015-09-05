@@ -94,6 +94,14 @@ attribute to preload images but not implemented yet
 * cg-hot attribute added - reloads all content contained in element with this attribute
 * stagechange Hotcontent - implement cg-hot
 
+**1.2.0**
+* cG.fBox object allows global options that overwrite everything else
+* direction is now expanded
+* removed avx temporarily
+* additive feature added - added allows for easy comic page addition without modifying script.json
+* readdir feature allows read direction that changes direction of auto generated controls
+* arrow feature added allows control navigation by arrow keys
+
 ## comix-ngn Writer version 1.0.0 
 ### Alpha
 **0.5.0**: "Initial Setup, Version control
