@@ -12,6 +12,7 @@ A WordPress plugin that embeds comix-ngn into a WordPress site.
 * Automatically handles script creation.
 * Currently does not support plugin options.
 * See for more elaboration.
+
 ### Bellerophon
  [Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/plugins/bellerophon.cng.js) | [Min](https://github.com/ogewan/comix-ngn/blob/master/plugins/bellerophon.cng.min.js)
 
