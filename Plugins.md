@@ -6,6 +6,12 @@ In general, plugins follow a certain set of rules:
 * Order matters: When a plugin is loaded it makes itself the new default. Hence the last loaded plugin becomes the default functionality of whatever it modifies.
 
 ## Special Plugins
+### comix-ngn WordPress beta :new:
+
+A WordPress plugin that embeds comix-ngn into a WordPress site.
+* Automatically handles script creation.
+* Currently does not support plugin options.
+* See for more elaboration.
 ### Bellerophon
  [Raw](https://raw.githubusercontent.com/ogewan/comix-ngn/master/plugins/bellerophon.cng.js) | [Min](https://github.com/ogewan/comix-ngn/blob/master/plugins/bellerophon.cng.min.js)
 
